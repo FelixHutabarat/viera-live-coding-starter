@@ -31,12 +31,21 @@ class PurchasingPanelProvider extends PanelProvider
             ->colors([
                 'primary' => Color::Indigo,
             ])
-            ->discoverResources(in: app_path('Filament/Purchasing/Resources'), for: 'App\\Filament\\Purchasing\\Resources')
-            ->discoverPages(in: app_path('Filament/Purchasing/Pages'), for: 'App\\Filament\\Purchasing\\Pages')
+            ->discoverResources(
+                in: app_path('Filament/Purchasing/Resources'),
+                for: 'App\\Filament\\Purchasing\\Resources'
+            )
+            ->discoverPages(
+                in: app_path('Filament/Purchasing/Pages'),
+                for: 'App\\Filament\\Purchasing\\Pages'
+            )
             ->pages([
                 Pages\Dashboard::class,
             ])
-            ->discoverWidgets(in: app_path('Filament/Purchasing/Widgets'), for: 'App\\Filament\\Purchasing\\Widgets')
+            ->discoverWidgets(
+                in: app_path('Filament/Purchasing/Widgets'),
+                for: 'App\\Filament\\Purchasing\\Widgets'
+            )
             ->widgets([
                 Widgets\AccountWidget::class,
             ])
